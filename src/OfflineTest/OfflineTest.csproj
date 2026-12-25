@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Runs the parts of route 2 that need no game (the list of bundle files, the index and cache, the reads) on real bundle files.
+       Build, then: route2-offline-test <plugins folder> <an empty work folder> <bundle name, LZ4> <bundle name, LZMA> -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>route2-offline-test</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\bundle-reader\BundleReader\*.cs" Link="BundleReader\%(Filename)%(Extension)" />
+    <Compile Include="..\LazyMonsters\BundleMap.cs" Link="BundleMap.cs" />
+    <Compile Include="..\LazyMonsters\BundleCache.cs" Link="BundleCache.cs" />
+  </ItemGroup>
+</Project>

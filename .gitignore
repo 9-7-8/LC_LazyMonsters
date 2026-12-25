@@ -1,0 +1,16 @@
+# private notes
+SPEC-raw.md
+CLAUDE.md
+# scratch output and test runs (never public)
+work/
+# builds
+bin/
+obj/
+**/__pycache__/
+release/*.zip
+*.dll
+
+# internal working notes: local only
+DESIGN.md
+REVIEW-0.0.1.md
+src/NOTES.md
